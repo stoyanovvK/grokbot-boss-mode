@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--g:linear-gradient(100deg,#ff9a5a 0%,#ef4f86 28%,#8b5cf6 55%,#4f7cff 78%,#38bdf8 100%)}
+html,body{width:1280px;height:640px;background:#07070b;color:#fff;font-family:Inter,sans-serif;overflow:hidden}
+.wrap{position:relative;width:1280px;height:640px;padding:50px 60px;overflow:hidden}
+.glow{position:absolute;right:-180px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.30),rgba(239,79,134,.12) 45%,transparent 70%)}
+.glow2{position:absolute;left:-260px;bottom:-320px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,154,90,.16),transparent 65%)}
+.bar{position:absolute;left:0;top:0;width:100%;height:6px;background:var(--g)}
+.brand{position:relative;display:flex;align-items:center;gap:14px;font-weight:600;letter-spacing:.34em;font-size:18px;color:#e9e9f2}
+.brand svg{width:50px;height:34px}
+h1{position:relative;margin-top:46px;font-weight:900;font-size:56px;line-height:1.06;letter-spacing:-.035em;white-space:nowrap}
+h1 span{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{position:relative;margin-top:24px;font-size:21px;line-height:1.42;color:#c9c9d6;width:600px}
+.sub b{color:#fff;font-weight:600}
+.chips{position:relative;margin-top:28px;display:flex;gap:10px}
+.chip{padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.by{position:absolute;left:60px;bottom:38px;font-family:'JetBrains Mono',monospace;font-size:16px;color:#8d8da0}
+.by b{color:#fff;font-weight:600}
+.panel{position:absolute;right:60px;top:60px;width:470px;border-radius:22px;background:rgba(16,16,24,.9);border:1px solid rgba(255,255,255,.10);box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.ph{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid rgba(255,255,255,.08);font-size:13px;font-weight:600;letter-spacing:.2em;color:#9a9ab0}
+.ph i{font-style:normal;color:#fff;letter-spacing:.06em;font-weight:500;font-size:12px;opacity:.7}
+.org{position:relative;padding:20px 22px 8px}
+.boss{position:relative;margin:0 auto;width:270px;display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:16px;background:rgba(18,14,30,.95)}
+.boss:before{content:"";position:absolute;inset:-1px;border-radius:17px;padding:1.5px;background:var(--g);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.boss svg{width:46px;height:30px;flex:none}
+.boss .n{font-weight:800;font-size:18px}
+.boss .r{font-size:12.5px;color:#a9a9bd;font-family:'JetBrains Mono',monospace;margin-top:2px}
+.lines{height:30px;position:relative}
+.lines svg{position:absolute;left:0;top:0;width:100%;height:30px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.w{border-radius:14px;padding:11px 14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-left:4px solid var(--c)}
+.w .n{font-weight:800;font-size:16px}
+.w .r{font-size:12.5px;color:#a9a9bd;margin-top:3px}
+.w .t{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--c);margin-top:6px;letter-spacing:.04em}
+.flow{margin:14px 22px 18px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.035);border:1px dashed rgba(255,255,255,.12);font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#c9c9d6;line-height:1.7}
+.flow b{color:#fff;font-weight:600}
+.flow em{font-style:normal;color:#38bdf8;font-weight:600}
+.mascot{position:absolute;right:66px;bottom:22px;width:110px;height:72px;filter:drop-shadow(0 14px 28px rgba(139,92,246,.5))}
+.tag{position:absolute;right:192px;bottom:38px;font-family:"JetBrains Mono",monospace;font-size:15px;color:#8d8da0;text-align:right;line-height:1.5}
+.tag b{color:#fff;font-weight:600}
+</style></head>
+<body><div class="wrap">
+  <div class="bar"></div><div class="glow"></div><div class="glow2"></div>
+  <div class="brand">
+    <svg viewBox="0 0 52 34"><defs><linearGradient id="gb" gradientUnits="userSpaceOnUse" x1="4" y1="1" x2="49" y2="31"><stop offset="0" stop-color="#ff9a5a"/><stop offset=".3" stop-color="#ef4f86"/><stop offset=".6" stop-color="#8b5cf6"/><stop offset=".85" stop-color="#4f7cff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><g fill="url(#gb)"><circle cx="15" cy="20" r="11"/><circle cx="26" cy="13" r="12"/><circle cx="38" cy="20" r="11"/><rect x="15" y="18" width="23" height="13"/></g><rect x="21.5" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/><rect x="28" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/></svg>
+    GROKBOT BOSS MODE
+  </div>
+  <h1>Stop picking a model.<br><span>Make GrokBot the boss.</span></h1>
+  <div class="sub"><b>Astra 6.3, Fable 5.2, Opus 5.5 and Gemini 4 Neon</b> work for your GrokBot through T3 Code, on the subscriptions you already have.</div>
+  <div class="chips"><div class="chip">1 connector</div><div class="chip">6 plays</div><div class="chip">you merge</div></div>
+  <div class="by">open source · free · by <b>@vartekxx</b></div>
+
+  <div class="panel">
+    <div class="ph"><span>THE TEAM</span><i>via T3 Code · MCP</i></div>
+    <div class="org">
+      <div class="boss">
+        <svg viewBox="0 0 52 34"><g fill="url(#gb)"><circle cx="15" cy="20" r="11"/><circle cx="26" cy="13" r="12"/><circle cx="38" cy="20" r="11"/><rect x="15" y="18" width="23" height="13"/></g><rect x="21.5" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/><rect x="28" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/></svg>
+        <div><div class="n">GrokBot</div><div class="r">the boss · never codes</div></div>
+      </div>
+      <div class="lines"><svg viewBox="0 0 426 30" preserveAspectRatio="none"><path d="M213 0 V12 M106 12 H320 M106 12 V30 M320 12 V30" stroke="rgba(255,255,255,.22)" stroke-width="1.5" fill="none"/></svg></div>
+      <div class="grid">
+        <div class="w" style="--c:#ff9a5a"><div class="n">Fable 5.2</div><div class="r">architect: plans + reviews</div><div class="t">CLAUDE CODE</div></div>
+        <div class="w" style="--c:#ef4f86"><div class="n">Opus 5.5</div><div class="r">builder: code + tests</div><div class="t">CLAUDE CODE</div></div>
+        <div class="w" style="--c:#8b5cf6"><div class="n">GPT-6.3 Astra</div><div class="r">deep runner: hours-long</div><div class="t">CODEX · PERSISTENT</div></div>
+        <div class="w" style="--c:#38bdf8"><div class="n">Gemini 4 Neon</div><div class="r">reader: the whole repo</div><div class="t">ANTIGRAVITY</div></div>
+      </div>
+    </div>
+    <div class="flow"><b>issue #128</b> → plan → build → review → <b>draft PR</b><br>GrokBot: "4 checks pass" · <em>you merge</em> <span style="color:#6f6f84">· example</span></div>
+  </div>
+  <div class="tag">send it to your GrokBot:<br><b>"set up GROKBOT.md"</b></div>
+  <svg class="mascot" viewBox="0 0 52 34"><g fill="url(#gb)"><circle cx="15" cy="20" r="11"/><circle cx="26" cy="13" r="12"/><circle cx="38" cy="20" r="11"/><rect x="15" y="18" width="23" height="13"/></g><rect x="21.5" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/><rect x="28" y="15" width="3.4" height="8" rx="1.7" fill="#fff"/></svg>
+</div></body></html>

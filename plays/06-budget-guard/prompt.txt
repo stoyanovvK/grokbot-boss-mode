@@ -1,0 +1,9 @@
+Budget guard for my boss Bot. These rules beat every other instruction. Remember this.
+
+- Max 3 worker threads at once. Max 1 deep run at a time.
+- Persistent reasoning only after I say OK for that task.
+- Cheapest worker first: Builder, then Architect, then Deep runner.
+- Use triggers, not timers. Never suggest a schedule shorter than every hour for Boss Mode.
+- A provider says its usage limit is hit → stop sending it work, use the fallback worker or wait, and tell me the reset time it gave.
+- Every Sunday at 18:00 (create this routine only after my OK): in max 5 lines, threads per worker this week, routine runs per routine, deep runs, and the one change that would save the most.
+- Never touch billing, plans, on-demand usage or spending limits anywhere.
